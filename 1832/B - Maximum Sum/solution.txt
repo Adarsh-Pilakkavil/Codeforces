@@ -1,0 +1,16 @@
+for _ in range(int(input())):
+    n,k=map(int,input().split())
+    l=list(map(int,input().split()))
+    l.sort()
+    s=sum(l)
+    p1=0
+    s1=0
+    s2=s-sum(l[:n-k])
+    c=0
+    for i in range(k):
+        c=max(c,s-s1-s2)
+        s1+=l[p1]+l[p1+1]
+        p1+=2
+        s2-=l[n-k+i]
+    c=max(c,s-s1-s2)
+    print(c)
