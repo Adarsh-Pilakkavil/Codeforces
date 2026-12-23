@@ -6,33 +6,34 @@
 
 | Total Problems | Topics |
 |---|---|
-| 86 | 21 |
+| 101 | 22 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (2)
-- [binary search](#binary-search) (5)
-- [bitmasks](#bitmasks) (5)
-- [brute force](#brute-force) (14)
-- [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (19)
-- [data structures](#data-structures) (4)
+- [binary search](#binary-search) (8)
+- [bitmasks](#bitmasks) (6)
+- [brute force](#brute-force) (18)
+- [combinatorics](#combinatorics) (2)
+- [constructive algorithms](#constructive-algorithms) (21)
+- [data structures](#data-structures) (6)
 - [dfs and similar](#dfs-and-similar) (2)
-- [dp](#dp) (3)
+- [dp](#dp) (6)
 - [dsu](#dsu) (1)
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (3)
-- [geometry](#geometry) (2)
-- [greedy](#greedy) (44)
-- [implementation](#implementation) (17)
-- [math](#math) (41)
-- [number theory](#number-theory) (9)
+- [geometry](#geometry) (4)
+- [greedy](#greedy) (49)
+- [implementation](#implementation) (21)
+- [math](#math) (46)
+- [number theory](#number-theory) (10)
 - [schedules](#schedules) (1)
-- [sortings](#sortings) (17)
-- [strings](#strings) (14)
-- [two pointers](#two-pointers) (6)
+- [shortest paths](#shortest-paths) (1)
+- [sortings](#sortings) (23)
+- [strings](#strings) (16)
+- [two pointers](#two-pointers) (8)
 
 ---
 
@@ -50,6 +51,9 @@
 | 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
 | 1725B | [Basketball Together](https://codeforces.com/contest/1725/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1725/B%20-%20Basketball%20Together/solution.txt) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.txt) |
+| 1850E | [Cardboard for Pictures](https://codeforces.com/contest/1850/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1850/E%20-%20Cardboard%20for%20Pictures/solution.txt) |
+| 1873E | [Building an Aquarium](https://codeforces.com/contest/1873/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1873/E%20-%20Building%20an%20Aquarium/solution.txt) |
+| 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.txt) |
 | 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.py) |
 | 2237C | [Duck Surplus](https://codeforces.com/contest/2237/problem/C) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2237/C%20-%20Duck%20Surplus/solution.txt) |
 
@@ -60,6 +64,7 @@
 | 1567B | [MEXor Mixup](https://codeforces.com/contest/1567/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1567/B%20-%20MEXor%20Mixup/solution.txt) |
 | 1632B | [Roof Construction](https://codeforces.com/contest/1632/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1632/B%20-%20Roof%20Construction/solution.txt) |
 | 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
+| 1842B | [Tenzing and Books](https://codeforces.com/contest/1842/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1842/B%20-%20Tenzing%20and%20Books/solution.txt) |
 | 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.txt) |
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.txt) |
 
@@ -72,6 +77,9 @@
 | 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
+| 1891B | [Deja Vu](https://codeforces.com/contest/1891/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1891/B%20-%20Deja%20Vu/solution.txt) |
+| 1899B | [250 Thousand Tons of TNT](https://codeforces.com/contest/1899/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/B%20-%20250%20Thousand%20Tons%20of%20TNT/solution.txt) |
+| 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
 | 2162A | [Beautiful Average](https://codeforces.com/contest/2162/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2162/A%20-%20Beautiful%20Average/solution.py) |
 | 2171A | [Shizuku Hoshikawa and Farm Legs](https://codeforces.com/contest/2171/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2171/A%20-%20Shizuku%20Hoshikawa%20and%20Farm%20Legs/solution.py) |
 | 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.py) |
@@ -80,6 +88,7 @@
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.txt) |
+| 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.txt) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.txt) |
 
 ### combinatorics
@@ -87,11 +96,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.txt) |
+| 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
 
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1312B | [Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1312/B%20-%20Bogosort/solution.txt) |
 | 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
 | 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
 | 1614B | [Divan and a New Project ](https://codeforces.com/contest/1614/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1614/B%20-%20Divan%20and%20a%20New%20Project%20/solution.txt) |
@@ -108,6 +119,7 @@
 | 2241B | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | 1100 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2241/B%20-%20Good%20times%20Good%20times/solution.txt) |
 | 2244C | [Stepan and Permutation](https://codeforces.com/contest/2244/problem/C) | 1100 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2244/C%20-%20Stepan%20and%20Permutation/solution.txt) |
 | 2250B | [String Construction](https://codeforces.com/contest/2250/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2250/B%20-%20String%20Construction/solution.txt) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/C%20-%20101/solution.txt) |
 | 2266D | [Falling Concrete](https://codeforces.com/contest/2266/problem/D) | 1400 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/D%20-%20Falling%20Concrete/solution.txt) |
 | 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.txt) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
@@ -117,8 +129,10 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
+| 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.txt) |
 | 2266D | [Falling Concrete](https://codeforces.com/contest/2266/problem/D) | 1400 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/D%20-%20Falling%20Concrete/solution.txt) |
+| 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.txt) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.txt) |
 
 ### dfs and similar
@@ -133,6 +147,9 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1883C | [Raspberries](https://codeforces.com/contest/1883/problem/C) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1883/C%20-%20Raspberries/solution.txt) |
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
+| 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.txt) |
+| 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.txt) |
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.txt) |
 
@@ -161,6 +178,8 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1620B | [Triangles on a Rectangle](https://codeforces.com/contest/1620/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1620/B%20-%20Triangles%20on%20a%20Rectangle/solution.txt) |
+| 1850E | [Cardboard for Pictures](https://codeforces.com/contest/1850/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1850/E%20-%20Cardboard%20for%20Pictures/solution.txt) |
+| 1869B | [2D Traveling](https://codeforces.com/contest/1869/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1869/B%20-%202D%20Traveling/solution.txt) |
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 
 ### greedy
@@ -181,9 +200,13 @@
 | 1725B | [Basketball Together](https://codeforces.com/contest/1725/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1725/B%20-%20Basketball%20Together/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 1831B | [Array merging](https://codeforces.com/contest/1831/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1831/B%20-%20Array%20merging/solution.txt) |
+| 1842B | [Tenzing and Books](https://codeforces.com/contest/1842/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1842/B%20-%20Tenzing%20and%20Books/solution.txt) |
 | 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1849/B%20-%20Monsters/solution.txt) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.txt) |
 | 1876A | [Helmets in Night Light](https://codeforces.com/contest/1876/problem/A) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1876/A%20-%20Helmets%20in%20Night%20Light/solution.txt) |
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
+| 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.txt) |
+| 1914C | [Quests](https://codeforces.com/contest/1914/problem/C) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1914/C%20-%20Quests/solution.txt) |
 | 2162A | [Beautiful Average](https://codeforces.com/contest/2162/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2162/A%20-%20Beautiful%20Average/solution.py) |
 | 2176A | [Operations with Inversions](https://codeforces.com/contest/2176/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2176/A%20-%20Operations%20with%20Inversions/solution.py) |
 | 2178A | [Yes or Yes](https://codeforces.com/contest/2178/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2178/A%20-%20Yes%20or%20Yes/solution.py) |
@@ -205,6 +228,7 @@
 | 2248B | [Merge to Match](https://codeforces.com/contest/2248/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2248/B%20-%20Merge%20to%20Match/solution.txt) |
 | 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/C%20-%20101/solution.txt) |
 | 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.txt) |
 | 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
 | 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
@@ -216,12 +240,16 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.txt) |
+| 1362A | [Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1362/A%20-%20Johnny%20and%20Ancient%20Computer/solution.txt) |
 | 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
 | 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.txt) |
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.txt) |
+| 1850E | [Cardboard for Pictures](https://codeforces.com/contest/1850/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1850/E%20-%20Cardboard%20for%20Pictures/solution.txt) |
+| 1899B | [250 Thousand Tons of TNT](https://codeforces.com/contest/1899/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/B%20-%20250%20Thousand%20Tons%20of%20TNT/solution.txt) |
 | 2176A | [Operations with Inversions](https://codeforces.com/contest/2176/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2176/A%20-%20Operations%20with%20Inversions/solution.py) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.py) |
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.py) |
@@ -247,9 +275,14 @@
 | 1715B | [Beautiful Array](https://codeforces.com/contest/1715/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1715/B%20-%20Beautiful%20Array/solution.txt) |
 | 1765M | [Minimum LCM](https://codeforces.com/contest/1765/problem/M) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1765/M%20-%20Minimum%20LCM/solution.txt) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.txt) |
+| 1842B | [Tenzing and Books](https://codeforces.com/contest/1842/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1842/B%20-%20Tenzing%20and%20Books/solution.txt) |
 | 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1849/B%20-%20Monsters/solution.txt) |
+| 1850E | [Cardboard for Pictures](https://codeforces.com/contest/1850/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1850/E%20-%20Cardboard%20for%20Pictures/solution.txt) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.txt) |
+| 1869B | [2D Traveling](https://codeforces.com/contest/1869/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1869/B%20-%202D%20Traveling/solution.txt) |
 | 1883C | [Raspberries](https://codeforces.com/contest/1883/problem/C) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1883/C%20-%20Raspberries/solution.txt) |
+| 1891B | [Deja Vu](https://codeforces.com/contest/1891/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1891/B%20-%20Deja%20Vu/solution.txt) |
+| 1914C | [Quests](https://codeforces.com/contest/1914/problem/C) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1914/C%20-%20Quests/solution.txt) |
 | 2145A | [Candies for Nephews](https://codeforces.com/contest/2145/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2145/A%20-%20Candies%20for%20Nephews/solution.py) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2167/A%20-%20Square%3F/solution.py) |
 | 2171A | [Shizuku Hoshikawa and Farm Legs](https://codeforces.com/contest/2171/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2171/A%20-%20Shizuku%20Hoshikawa%20and%20Farm%20Legs/solution.py) |
@@ -288,6 +321,7 @@
 | 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
 | 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
 | 1765M | [Minimum LCM](https://codeforces.com/contest/1765/problem/M) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1765/M%20-%20Minimum%20LCM/solution.txt) |
+| 1899B | [250 Thousand Tons of TNT](https://codeforces.com/contest/1899/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/B%20-%20250%20Thousand%20Tons%20of%20TNT/solution.txt) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.txt) |
 | 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.txt) |
 | 2244C | [Stepan and Permutation](https://codeforces.com/contest/2244/problem/C) | 1100 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2244/C%20-%20Stepan%20and%20Permutation/solution.txt) |
@@ -300,17 +334,29 @@
 |---|---------|------------|----------|
 | 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.py) |
 
+### shortest paths
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1869B | [2D Traveling](https://codeforces.com/contest/1869/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1869/B%20-%202D%20Traveling/solution.txt) |
+
 ### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.txt) |
+| 1312B | [Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1312/B%20-%20Bogosort/solution.txt) |
 | 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
 | 1614B | [Divan and a New Project ](https://codeforces.com/contest/1614/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1614/B%20-%20Divan%20and%20a%20New%20Project%20/solution.txt) |
 | 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 1725B | [Basketball Together](https://codeforces.com/contest/1725/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1725/B%20-%20Basketball%20Together/solution.txt) |
 | 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1849/B%20-%20Monsters/solution.txt) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.txt) |
+| 1869B | [2D Traveling](https://codeforces.com/contest/1869/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1869/B%20-%202D%20Traveling/solution.txt) |
+| 1873E | [Building an Aquarium](https://codeforces.com/contest/1873/problem/E) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1873/E%20-%20Building%20an%20Aquarium/solution.txt) |
 | 1876A | [Helmets in Night Light](https://codeforces.com/contest/1876/problem/A) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1876/A%20-%20Helmets%20in%20Night%20Light/solution.txt) |
+| 1891B | [Deja Vu](https://codeforces.com/contest/1891/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1891/B%20-%20Deja%20Vu/solution.txt) |
+| 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.txt) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2167/A%20-%20Square%3F/solution.py) |
 | 2167B | [Your Name](https://codeforces.com/contest/2167/problem/B) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2167/B%20-%20Your%20Name/solution.py) |
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.py) |
@@ -326,10 +372,12 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.txt) |
 | 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.txt) |
 | 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.txt) |
+| 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
 | 2167B | [Your Name](https://codeforces.com/contest/2167/problem/B) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2167/B%20-%20Your%20Name/solution.py) |
 | 2178A | [Yes or Yes](https://codeforces.com/contest/2178/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2178/A%20-%20Yes%20or%20Yes/solution.py) |
 | 2179A | [Blackslex and Password](https://codeforces.com/contest/2179/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2179/A%20-%20Blackslex%20and%20Password/solution.py) |
@@ -349,6 +397,8 @@
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.txt) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.txt) |
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
+| 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.txt) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2254/B%20-%20Evanescent/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 
