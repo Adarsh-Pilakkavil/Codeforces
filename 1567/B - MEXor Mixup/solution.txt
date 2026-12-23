@@ -1,0 +1,18 @@
+t=int(input())
+for _ in range(t):
+    a,b=map(int,input().split())
+    if (a-1)%4==1:
+        x=1
+    elif (a-1)%4==0:
+        x=a-1
+    elif (a-1)%4==2:
+        x=a
+    else:
+        x=0
+    if x==b:
+        print(a)
+    else:
+        if x^b!=a:
+            print(a+1)
+        else:
+            print(a+2)
