@@ -1,0 +1,17 @@
+for _ in range(int(input())):
+    n,x=map(int,input().split())
+    l=list(map(int,input().split()))
+    l.sort()
+    h=l[0]
+    for i in range(1,n):
+        g=l[i]-h
+        need=g*i
+        if x<need:
+            h+=x//i
+            x=0
+            break
+        x-=need
+        h=l[i]    
+    if x>0:
+        h+=x//n
+    print(h)
