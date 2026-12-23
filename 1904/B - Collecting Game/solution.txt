@@ -1,0 +1,17 @@
+for _ in range(int(input())):
+    n=int(input())
+    l=list(map(int,input().split()))
+    a=sorted((v,idx) for idx,v in enumerate(l))
+    r=0
+    pref=[a[0][0],]
+    for i in range(1,n):
+        pref.append(pref[-1]+a[i][0])
+    i=0
+    while i<n:
+        r=i
+        while r+1<n and pref[r]>=a[r+1][0]:
+            r+=1
+        for j in range(i,r+1):
+            l[a[j][1]]=r
+        i=r+1
+    print(*l)
