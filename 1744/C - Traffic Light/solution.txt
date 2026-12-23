@@ -1,0 +1,21 @@
+t=int(input())
+for _ in range(t):
+    t=input().split()
+    n=int(t[0])
+    c=t[1]
+    s=input()
+    s=s*2
+    k=0
+    left=s.index(c)
+    d=s.index('g')
+    f=True
+    for i in range(left,n):
+        if s[i]==c and not f:
+            left=i
+            f=True
+        if s[i]=='g' and f:
+            k=max(k,i-left)
+            f=False
+    if f:
+        k=max(k,n+d-left)
+    print(k)
