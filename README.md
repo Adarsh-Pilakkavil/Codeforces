@@ -6,32 +6,32 @@
 
 | Total Problems | Topics |
 |---|---|
-| 71 | 21 |
+| 86 | 21 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (2)
-- [binary search](#binary-search) (4)
-- [bitmasks](#bitmasks) (2)
-- [brute force](#brute-force) (11)
+- [binary search](#binary-search) (5)
+- [bitmasks](#bitmasks) (5)
+- [brute force](#brute-force) (14)
 - [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (15)
-- [data structures](#data-structures) (3)
+- [constructive algorithms](#constructive-algorithms) (19)
+- [data structures](#data-structures) (4)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (3)
 - [dsu](#dsu) (1)
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (3)
-- [geometry](#geometry) (1)
-- [greedy](#greedy) (36)
-- [implementation](#implementation) (16)
-- [math](#math) (34)
-- [number theory](#number-theory) (5)
+- [geometry](#geometry) (2)
+- [greedy](#greedy) (44)
+- [implementation](#implementation) (17)
+- [math](#math) (41)
+- [number theory](#number-theory) (9)
 - [schedules](#schedules) (1)
-- [sortings](#sortings) (15)
-- [strings](#strings) (12)
+- [sortings](#sortings) (17)
+- [strings](#strings) (14)
 - [two pointers](#two-pointers) (6)
 
 ---
@@ -47,6 +47,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
 | 1725B | [Basketball Together](https://codeforces.com/contest/1725/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1725/B%20-%20Basketball%20Together/solution.txt) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.txt) |
 | 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.py) |
@@ -56,13 +57,19 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1567B | [MEXor Mixup](https://codeforces.com/contest/1567/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1567/B%20-%20MEXor%20Mixup/solution.txt) |
+| 1632B | [Roof Construction](https://codeforces.com/contest/1632/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1632/B%20-%20Roof%20Construction/solution.txt) |
 | 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.txt) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.txt) |
 
 ### brute force
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1411B | [Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1411/B%20-%20Fair%20Numbers/solution.txt) |
+| 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
+| 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 2162A | [Beautiful Average](https://codeforces.com/contest/2162/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2162/A%20-%20Beautiful%20Average/solution.py) |
@@ -85,6 +92,10 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
+| 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
+| 1614B | [Divan and a New Project ](https://codeforces.com/contest/1614/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1614/B%20-%20Divan%20and%20a%20New%20Project%20/solution.txt) |
+| 1632B | [Roof Construction](https://codeforces.com/contest/1632/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1632/B%20-%20Roof%20Construction/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
 | 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
@@ -105,6 +116,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.txt) |
 | 2266D | [Falling Concrete](https://codeforces.com/contest/2266/problem/D) | 1400 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/D%20-%20Falling%20Concrete/solution.txt) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.txt) |
@@ -148,12 +160,20 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1620B | [Triangles on a Rectangle](https://codeforces.com/contest/1620/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1620/B%20-%20Triangles%20on%20a%20Rectangle/solution.txt) |
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.txt) |
+| 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
+| 1447B | [Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1447/B%20-%20Numbers%20Box/solution.txt) |
+| 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
+| 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
+| 1567B | [MEXor Mixup](https://codeforces.com/contest/1567/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1567/B%20-%20MEXor%20Mixup/solution.txt) |
+| 1620B | [Triangles on a Rectangle](https://codeforces.com/contest/1620/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1620/B%20-%20Triangles%20on%20a%20Rectangle/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
@@ -190,11 +210,13 @@
 | 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.txt) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.txt) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
 | 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.txt) |
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
@@ -216,6 +238,11 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1418A | [Buying Torches](https://codeforces.com/contest/1418/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1418/A%20-%20Buying%20Torches/solution.txt) |
+| 1447B | [Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1447/B%20-%20Numbers%20Box/solution.txt) |
+| 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
+| 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
+| 1620B | [Triangles on a Rectangle](https://codeforces.com/contest/1620/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1620/B%20-%20Triangles%20on%20a%20Rectangle/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
 | 1715B | [Beautiful Array](https://codeforces.com/contest/1715/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1715/B%20-%20Beautiful%20Array/solution.txt) |
 | 1765M | [Minimum LCM](https://codeforces.com/contest/1765/problem/M) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1765/M%20-%20Minimum%20LCM/solution.txt) |
@@ -250,16 +277,22 @@
 | 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.txt) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.txt) |
+| 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.txt) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.txt) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1411B | [Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1411/B%20-%20Fair%20Numbers/solution.txt) |
+| 1474B | [Different Divisors](https://codeforces.com/contest/1474/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1474/B%20-%20Different%20Divisors/solution.txt) |
+| 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
 | 1765M | [Minimum LCM](https://codeforces.com/contest/1765/problem/M) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1765/M%20-%20Minimum%20LCM/solution.txt) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.txt) |
 | 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.txt) |
 | 2244C | [Stepan and Permutation](https://codeforces.com/contest/2244/problem/C) | 1100 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2244/C%20-%20Stepan%20and%20Permutation/solution.txt) |
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2259/B%20-%20Minus%20Two/solution.txt) |
+| 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.txt) |
 
 ### schedules
 
@@ -271,6 +304,8 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1438B | [Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1438/B%20-%20Valerii%20Against%20Everyone/solution.txt) |
+| 1614B | [Divan and a New Project ](https://codeforces.com/contest/1614/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1614/B%20-%20Divan%20and%20a%20New%20Project%20/solution.txt) |
 | 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 1725B | [Basketball Together](https://codeforces.com/contest/1725/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1725/B%20-%20Basketball%20Together/solution.txt) |
 | 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1849/B%20-%20Monsters/solution.txt) |
@@ -291,6 +326,8 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.txt) |
+| 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.txt) |
 | 2167B | [Your Name](https://codeforces.com/contest/2167/problem/B) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2167/B%20-%20Your%20Name/solution.py) |
