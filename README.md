@@ -6,21 +6,28 @@
 
 | Total Problems | Topics |
 |---|---|
-| 10 | 7 |
+| 11 | 8 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (3)
-- [constructive algorithms](#constructive-algorithms) (3)
+- [constructive algorithms](#constructive-algorithms) (4)
 - [greedy](#greedy) (5)
 - [implementation](#implementation) (2)
 - [math](#math) (3)
-- [sortings](#sortings) (1)
+- [sortings](#sortings) (2)
 - [strings](#strings) (2)
 
 ---
+
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 
 ### brute force
 
@@ -34,6 +41,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.py) |
 | 2185A | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2185/A%20-%20Perfect%20Root/solution.py) |
 | 2188A | [Divisible Permutation](https://codeforces.com/contest/2188/problem/A) | 800 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2188/A%20-%20Divisible%20Permutation/solution.py) |
@@ -67,6 +75,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1682B | [AND Sorting](https://codeforces.com/contest/1682/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1682/B%20-%20AND%20Sorting/solution.txt) |
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [Python 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.py) |
 
 ### strings
