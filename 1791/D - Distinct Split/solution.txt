@@ -1,0 +1,18 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=input()
+    d={}
+    for i in a:
+        d[i]=d.get(i,0)+1
+    c=len(d)
+    d2={}
+    k=0
+    for i in range(len(a)-1):
+        d2[a[i]]=d.get(a[i],0)+1
+        if d[a[i]]==1:
+            del d[a[i]]
+        else:
+            d[a[i]]-=1
+        k=max(k,len(d2)+len(d))
+    print(k)
