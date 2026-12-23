@@ -1,0 +1,14 @@
+for _ in range(int(input())):
+    n,c=map(int,input().split())
+    a=list(map(int,input().split()))
+    for i in range(n):
+        a[i]+=i+1
+    a.sort()
+    i=0
+    while c>=0 and i<n:
+        c-=a[i]
+        i+=1
+    if c>=0:
+        print(n)
+    else:
+        print(i-1)
