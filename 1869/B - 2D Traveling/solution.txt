@@ -1,0 +1,12 @@
+for _ in range(int(input())):
+    n,k,a,b=map(int,input().split())
+    l=[]
+    for i in range(n):
+        x,y=map(int,input().split())
+        l.append((x,y))
+    ans=abs(l[a-1][0]-l[b-1][0])+abs(l[a-1][1]-l[b-1][1])
+    ca=cb=float("inf")
+    for i in range(k):
+        ca=min(ca,abs(l[a-1][0]-l[i][0])+abs(l[a-1][1]-l[i][1]))
+        cb=min(cb,abs(l[b-1][0]-l[i][0])+abs(l[b-1][1]-l[i][1]))
+    print(min(ans,ca+cb))
