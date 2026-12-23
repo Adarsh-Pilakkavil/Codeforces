@@ -1,0 +1,13 @@
+for _ in range(int(input())):
+    n=int(input())
+    d=n-1
+    k=-1
+    while d!=0:
+        d=d//2
+        k+=1
+    l=[]
+    for i in range(2**k-1,-1,-1):
+        l.append(i)
+    for i in range(2**k,n):
+        l.append(i)
+    print(*l)
