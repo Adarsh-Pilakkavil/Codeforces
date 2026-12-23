@@ -1,0 +1,14 @@
+for _ in range(int(input())):
+    n=int(input())
+    b=list(map(int,input().split()))
+    d={}
+    f=False
+    for i in b:
+        if i in d:
+            f=True
+            break
+        d[i]=1
+    if not f:
+        print("No")
+    else:
+        print("Yes")
