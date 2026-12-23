@@ -1,0 +1,12 @@
+n,d=map(int,input().split())
+p=list(map(int,input().split()))
+p.sort(reverse=True)
+count=0
+k=0
+for i in p:
+    num=d//i+1
+    if count+num>n:
+        break
+    count+=num
+    k+=1
+print(k)
