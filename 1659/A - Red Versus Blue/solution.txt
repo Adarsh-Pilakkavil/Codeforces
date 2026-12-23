@@ -1,0 +1,7 @@
+t=int(input())
+for _ in range(t):
+    n,r,b=map(int,input().split())
+    k=r//(b+1)
+    q=r%(b+1)
+    s=("R"*(k+1)+"B")*q+("R"*k+"B")*(b-q)+"R"*k
+    print(s)
