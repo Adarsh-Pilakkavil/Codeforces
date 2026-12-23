@@ -1,0 +1,14 @@
+t=int(input())
+for _ in range(t):
+    n,x=map(int,input().split())
+    a=list(map(int,input().split()))
+    l,r=-float("inf"),float("inf")
+    c=0
+    for i in range(n):
+        l=max(l,a[i]-x)
+        r=min(r,a[i]+x)
+        if l>r:
+            c+=1
+            l,r=a[i]-x,a[i]+x
+    print(c)
+    
