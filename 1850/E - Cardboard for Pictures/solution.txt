@@ -1,0 +1,11 @@
+for _ in range(int(input())):
+    n,c=map(int,input().split())
+    l=list(map(int,input().split()))
+    s1,s2=0,0
+    for i in l:
+        s1+=i
+        s2+=i*i
+    d=s1**2-n*(s2-c)
+    d=d**0.5
+    ans=(-s1+d)/(2*n)
+    print(int(ans))
