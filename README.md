@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 101 | 22 |
+| 102 | 22 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (8)
 - [bitmasks](#bitmasks) (6)
-- [brute force](#brute-force) (18)
+- [brute force](#brute-force) (19)
 - [combinatorics](#combinatorics) (2)
 - [constructive algorithms](#constructive-algorithms) (21)
 - [data structures](#data-structures) (6)
@@ -25,14 +25,14 @@
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (3)
 - [geometry](#geometry) (4)
-- [greedy](#greedy) (49)
+- [greedy](#greedy) (50)
 - [implementation](#implementation) (21)
 - [math](#math) (46)
 - [number theory](#number-theory) (10)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (23)
-- [strings](#strings) (16)
+- [strings](#strings) (17)
 - [two pointers](#two-pointers) (8)
 
 ---
@@ -75,6 +75,7 @@
 | 1411B | [Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1411/B%20-%20Fair%20Numbers/solution.txt) |
 | 1485A | [Add and Divide](https://codeforces.com/contest/1485/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1485/A%20-%20Add%20and%20Divide/solution.txt) |
 | 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
+| 1673B | [A Perfectly Balanced String?](https://codeforces.com/contest/1673/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1673/B%20-%20A%20Perfectly%20Balanced%20String%3F/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 1891B | [Deja Vu](https://codeforces.com/contest/1891/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1891/B%20-%20Deja%20Vu/solution.txt) |
@@ -194,6 +195,7 @@
 | 1567B | [MEXor Mixup](https://codeforces.com/contest/1567/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1567/B%20-%20MEXor%20Mixup/solution.txt) |
 | 1620B | [Triangles on a Rectangle](https://codeforces.com/contest/1620/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1620/B%20-%20Triangles%20on%20a%20Rectangle/solution.txt) |
 | 1659A | [Red Versus Blue](https://codeforces.com/contest/1659/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1659/A%20-%20Red%20Versus%20Blue/solution.txt) |
+| 1673B | [A Perfectly Balanced String?](https://codeforces.com/contest/1673/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1673/B%20-%20A%20Perfectly%20Balanced%20String%3F/solution.txt) |
 | 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.txt) |
 | 1704B | [Luke is a Foodie](https://codeforces.com/contest/1704/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1704/B%20-%20Luke%20is%20a%20Foodie/solution.txt) |
 | 1715B | [Beautiful Array](https://codeforces.com/contest/1715/problem/B) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1715/B%20-%20Beautiful%20Array/solution.txt) |
@@ -375,6 +377,7 @@
 | 1155A | [Reverse a Substring](https://codeforces.com/contest/1155/problem/A) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1155/A%20-%20Reverse%20a%20Substring/solution.txt) |
 | 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.txt) |
 | 1506C | [Double-ended Strings](https://codeforces.com/contest/1506/problem/C) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1506/C%20-%20Double-ended%20Strings/solution.txt) |
+| 1673B | [A Perfectly Balanced String?](https://codeforces.com/contest/1673/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1673/B%20-%20A%20Perfectly%20Balanced%20String%3F/solution.txt) |
 | 1791D | [Distinct Split](https://codeforces.com/contest/1791/problem/D) | 1000 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1791/D%20-%20Distinct%20Split/solution.txt) |
 | 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [PyPy 3](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.txt) |
 | 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [PyPy 3-64](https://github.com/Adarsh-Pilakkavil/Codeforces/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.txt) |
