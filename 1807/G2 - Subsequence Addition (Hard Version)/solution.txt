@@ -1,0 +1,17 @@
+for _ in range(int(input())):
+    n=int(input())
+    l=list(map(int,input().split()))
+    l.sort()
+    if l[0]!=1:
+        print("NO")
+        continue
+    pref=l[0]
+    k=0
+    for i in range(1,n):
+        if l[i]>pref:
+            print("NO")
+            k=1
+            break
+        pref+=l[i]
+    if k==0:
+        print("YES")
