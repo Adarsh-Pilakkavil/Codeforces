@@ -1,0 +1,20 @@
+for _ in range(int(input())):
+    n=int(input())
+    l=list(map(int,input().split()))
+    d=[]
+    for i in range(1,int(n**0.5)+1,1):
+        if n%i==0:
+            d.append(i)
+            d.append(n//i)
+    pref=[0,]
+    for i in range(n):
+        pref.append(pref[-1]+l[i]) 
+    ans=0
+    for i in d:   
+        ma=-float("inf")
+        mi=float("inf")
+        for j in range(n//i):
+            ma=max(ma,pref[(j+1)*i]-pref[j*i])
+            mi=min(mi,pref[(j+1)*i]-pref[j*i])
+        ans=max(ans,ma-mi)
+    print(ans)
