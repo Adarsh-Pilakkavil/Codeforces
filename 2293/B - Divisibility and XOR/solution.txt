@@ -1,0 +1,31 @@
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    if n==1:
+        if k==1:
+            print("YES")
+            print(1)
+            print(2)
+        elif k==2:
+            print("YES")
+            print(2)
+            print(1,3)
+        else:
+            print("NO")
+        continue
+    if n == 2 and k == 3:
+        print("YES")
+        print(3)
+        print(1, 3, 6)
+        continue
+    m=n+1
+    if m<k:
+        print("NO")
+        continue
+    l=[1,3]
+    for _ in range(n-1):
+        l.append(l[-1]<<1)
+ 
+    print("YES")
+    print(len(l))
+    print(*l)
