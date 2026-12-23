@@ -1,0 +1,15 @@
+for _ in range(int(input())):
+    n,k=map(int,input().split())
+    l=[]
+    for i in range(n):
+        l.append(list(map(int,input().split())))
+    d=0
+    for i in range(n):
+        for j in range(n):
+            if l[i][j]!=l[n-i-1][n-j-1]:
+                d+=1
+    d=d//2
+    if k<d or (n%2==0 and (k-d)%2==1):
+        print("NO")
+    else:
+        print("YES")
