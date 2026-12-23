@@ -1,0 +1,30 @@
+t=int(input())
+for _ in range(t):
+    n,k,q=map(int,input().split())
+    a=list(map(int,input().split()))
+    l=[]
+    left=-1
+    c=0
+    for i in range(len(a)):
+        if a[i]<=q:
+            l.append(1)
+        else:
+            l.append(0)
+            if left==-1:
+                if i+1>=k:
+                    m=((i-k+1)*(i-k+2))//2
+                    c+=m
+                left=i+1
+                continue
+            if i-left>=k:
+                m=((i-left-k+1)*(i-left-k+2))//2
+                c+=m
+            left=i+1
+    if left == -1:
+        if n >= k:
+            m = ((n - k + 1) * (n - k + 2)) // 2
+            c += m
+    elif n - left >= k:
+        m = ((n - left - k + 1) * (n - left - k + 2)) // 2
+        c += m
+    print(c)
