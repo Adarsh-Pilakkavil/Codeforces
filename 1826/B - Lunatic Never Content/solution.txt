@@ -1,0 +1,8 @@
+import math 
+for _ in range(int(input())):
+    n=int(input())
+    l=list(map(int,input().split()))
+    g=0
+    for i in range(n//2):
+        g=math.gcd(g,abs(l[i]-l[n-i-1]))
+    print(g)
