@@ -1,0 +1,11 @@
+for _ in range(int(input())):
+    n=int(input())
+    s=input()
+    d={}
+    c=0
+    for i in range(n):
+        if s[i] in d:
+            continue
+        d[s[i]]=1
+        c+=n-i
+    print(c)
