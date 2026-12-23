@@ -1,0 +1,13 @@
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    s=input()
+    t=s[:k].count("W")
+    ans=t
+    for i in range(n-k):
+        if s[i]=="W":
+            t-=1
+        if s[i+k]=="W":
+            t+=1
+        ans=min(ans,t)
+    print(ans)
