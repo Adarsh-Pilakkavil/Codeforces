@@ -1,0 +1,23 @@
+for _ in range(int(input())):
+    s=input()
+    n=len(s)
+    if s=="1"*n:
+        print(n*n)
+        continue
+    if s=="0"*n:
+        print(0)
+        continue
+    s=2*s
+    a=0
+    c=0
+    for i in s:
+        if i=="1":
+            c+=1
+        else:
+            a=max(a,c)
+            c=0
+    a=max(a,c)
+    if a%2==0:
+        print((a//2)*(a//2+1))
+    else:
+        print((a//2+1)*(a//2+1))
