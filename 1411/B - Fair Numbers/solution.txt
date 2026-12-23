@@ -1,0 +1,14 @@
+def fair(x):
+    num=x
+    while num!=0:
+        d=num%10
+        if d!=0 and x%d!=0:
+            return False
+        num=num//10
+    return True
+for _ in range(int(input())):
+    n=int(input())
+    for i in range(2520):
+        if fair(n+i):
+            break
+    print(n+i)
