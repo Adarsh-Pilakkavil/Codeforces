@@ -1,0 +1,24 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    d={}
+    l=[i for i in range(n)]
+    for i in range(n):
+        d[a[i]]=d.get(a[i],0)+1
+    k=0
+    for i in d:
+        if d[i]==1:
+            print(-1)
+            k=-1
+            break
+    if k==-1:
+        continue
+    d={}
+    for i in range(n):
+        if a[i] in d:
+            l[d[a[i]]],l[i]=l[i],l[d[a[i]]]
+        d[a[i]]=i
+    for i in l:
+        print(i+1,end=" ")
+    print()
