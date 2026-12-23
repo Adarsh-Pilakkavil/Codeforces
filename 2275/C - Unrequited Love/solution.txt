@@ -1,0 +1,30 @@
+import random
+import sys
+ 
+it = iter(sys.stdin.buffer.read().split())
+input = lambda: next(it)
+ 
+RANDOM = random.randrange(1 << 62)
+ 
+out = []
+for _ in range(int(input())):
+    n = int(input())
+    l = [int(input()) for _ in range(n)]
+    f = []
+    d = {}
+    ans = 0
+    for i in range(n - 4):
+        curr = l[i] + l[i + 2] - l[i + 4]
+        key = curr ^ RANDOM
+        ans += d.get(key, 0)
+        if i >= 2 and f[i - 2] == curr:
+            ans -= 1
+        if i >= 4 and f[i - 4] == curr:
+            ans -= 1
+        d[key] = d.get(key, 0) + 1
+        f.append(curr)
+    out.append(str(ans))
+ 
+sys.stdout.write("
+".join(out) + "
+")
