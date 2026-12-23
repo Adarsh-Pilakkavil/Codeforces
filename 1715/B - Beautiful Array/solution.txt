@@ -1,0 +1,18 @@
+t=int(input())
+for _ in range(t):
+    n,k,b,s=map(int,input().split())
+    if k*b<=s<=b*k+(k-1)*n:
+        l=[]
+        l.append(k*b)
+        for i in range(n-1):
+            l.append(0)
+        sum=k*b
+        for i in range(n):
+            a=min(s-sum,k-1)
+            l[i]+=a
+            sum+=a
+        for i in l:
+            print(i,end=" ")
+        print()
+    else:
+        print(-1)
