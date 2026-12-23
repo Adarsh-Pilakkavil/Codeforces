@@ -1,0 +1,9 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    s=input()
+    a=set()
+    for i in range(n):
+        if s[i]==s[i+1]:
+            a.add(s[:i]+s[i+1:])
+    print(len(a))
