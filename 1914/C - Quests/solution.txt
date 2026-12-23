@@ -1,0 +1,13 @@
+for _ in range(int(input())):
+    n,k=map(int,input().split())
+    a=list(map(int,input().split()))
+    b=list(map(int,input().split()))
+    c=0
+    ca=0
+    cb=0
+    for i in range(min(n,k)):
+        ca+=a[i]
+        if b[i]>cb:
+            cb=b[i]
+        c=max(c,ca+(k-i-1)*cb)
+    print(c)
